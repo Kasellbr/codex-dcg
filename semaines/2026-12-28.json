@@ -1,0 +1,992 @@
+{
+ "version": 1,
+ "semaine": "2026-12-28",
+ "genere_le": "2026-12-27",
+ "jours": [
+  {
+   "date": "2026-12-28",
+   "jour": "Lundi",
+   "message": "Examen blanc UE 9 : 4 h, sans document. C'est un diagnostic après 7 semaines de coupure, pas un verdict : vise 50/100 et note tout ce qui bloque. À Melbourne, 8 h 30 à Paris = 18 h 30 chez toi.",
+   "seances": [
+    {
+     "id": "2026-12-28-exam-ue9",
+     "heure": "08:30-12:30",
+     "ue": "UE9",
+     "type": "Examen blanc",
+     "titre": "Examen blanc · UE 9 Comptabilité (4 h)",
+     "chapId": null,
+     "notion": "https://app.notion.com/p/3fc537c42d4b8101a1dec9749328d3e6",
+     "video": null,
+     "manuel": "Pas de manuel pendant l'épreuve. Bonus après : Vuibert DCG 9 ch. 4, sujet type d'examen 1 p. 103-106 (3 h) ; ch. 2 QCM 11-15 p. 44 (10 min)",
+     "resume": "## Examen blanc UE 9 (diagnostic)\n- **4 h**, sans document ni calculatrice, note /100 (÷ 5 pour /20)\n- D1 QCM (20) · D2 la comptabilité et ses professionnels (25) · D3 normalisation et principes (20) · D4 partie double (35)\n- Fil rouge : **SAS Calanque Kayak** (location de kayaks à Marseille)\n- Pièges : **101** seulement pour un apport, **404** pour une immobilisation, emprunt = **164** + intérêts **661**\n- Corrigé dans le toggle de la page : à ouvrir seulement après les 4 h",
+     "flashcards": [],
+     "qcm": [
+      {
+       "question": "Le texte qui oblige tout commerçant à tenir une comptabilité est :",
+       "options": [
+        "le Code civil (art. 1240)",
+        "le Code de commerce (art. L123-12)",
+        "le Code général des impôts (art. 38)",
+        "le Code monétaire et financier (art. L511-1)"
+       ],
+       "correctIndex": 1,
+       "explication": "Le Code de commerce, art. L123-12, impose la tenue d'une comptabilité au commerçant."
+      },
+      {
+       "question": "L'expert-comptable inscrit à l'Ordre a le monopole de :",
+       "options": [
+        "la certification des comptes annuels des sociétés",
+        "le contrôle fiscal des entreprises qu'il conseille",
+        "la tenue de la comptabilité d'entreprises qui ne l'emploient pas",
+        "la publication des comptes annuels au greffe"
+       ],
+       "correctIndex": 2,
+       "explication": "Ordonnance de 1945 : tenir la comptabilité d'autrui, hors contrat de travail, est réservé à l'expert-comptable."
+      },
+      {
+       "question": "Le mandat d'un commissaire aux comptes dure :",
+       "options": [
+        "trois exercices",
+        "six exercices",
+        "quatre exercices",
+        "dix exercices"
+       ],
+       "correctIndex": 1,
+       "explication": "Le CAC est nommé pour six exercices."
+      },
+      {
+       "question": "Depuis le 1er janvier 2024, les commissaires aux comptes sont régulés par :",
+       "options": [
+        "le Haut conseil du commissariat aux comptes (H3C)",
+        "l'Autorité des normes comptables (ANC)",
+        "le Conseil national de l'Ordre des experts-comptables",
+        "la Haute autorité de l'audit (H2A)"
+       ],
+       "correctIndex": 3,
+       "explication": "La H2A a succédé au H3C le 1er janvier 2024."
+      },
+      {
+       "question": "Dans l'Union européenne, les IFRS sont obligatoires pour :",
+       "options": [
+        "les comptes annuels de toutes les sociétés anonymes",
+        "les comptes annuels de toutes les sociétés commerciales",
+        "les comptes consolidés des sociétés cotées",
+        "les comptes consolidés de toutes les PME"
+       ],
+       "correctIndex": 2,
+       "explication": "Obligatoires depuis 2005 pour les comptes consolidés des sociétés cotées."
+      },
+      {
+       "question": "Les comptes annuels comprennent :",
+       "options": [
+        "le bilan, le journal et le grand livre",
+        "le bilan, la balance et le compte de résultat",
+        "le bilan, le compte de résultat et l'annexe",
+        "le compte de résultat, l'annexe et le rapport de gestion"
+       ],
+       "correctIndex": 2,
+       "explication": "Bilan + compte de résultat + annexe forment un tout indissociable."
+      },
+      {
+       "question": "Dans l'analyse d'une opération, une ressource correspond :",
+       "options": [
+        "à l'utilisation d'un flux de valeur",
+        "au solde débiteur d'un compte",
+        "au total des emplois de l'exercice",
+        "à l'origine d'un flux de valeur"
+       ],
+       "correctIndex": 3,
+       "explication": "Ressource = origine ; emploi = utilisation."
+      },
+      {
+       "question": "Dans un compte en T, le débit enregistre :",
+       "options": [
+        "les emplois, du côté gauche",
+        "les ressources, du côté gauche",
+        "les emplois, du côté droit",
+        "les ressources, du côté droit"
+       ],
+       "correctIndex": 0,
+       "explication": "Débit à gauche (emplois), crédit à droite (ressources)."
+      },
+      {
+       "question": "Le compte 404 enregistre les dettes envers :",
+       "options": [
+        "les fournisseurs de biens et services courants",
+        "les organismes sociaux comme l'Urssaf",
+        "les banques qui ont accordé un prêt",
+        "les fournisseurs d'immobilisations"
+       ],
+       "correctIndex": 3,
+       "explication": "401 = biens et services courants ; 404 = immobilisations."
+      },
+      {
+       "question": "Le compte 411 totalise 5 000 au débit et 3 200 au crédit. Son solde est :",
+       "options": [
+        "débiteur de 1 800",
+        "créditeur de 1 800",
+        "débiteur de 8 200",
+        "créditeur de 8 200"
+       ],
+       "correctIndex": 0,
+       "explication": "Débits > crédits : solde débiteur de 5 000 − 3 200 = 1 800."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "jour": "Mardi",
+   "message": "Examen blanc UE 1 (3 h) sur la règle de droit et ses sources, puis à 11 h 45 le test de niveau d'anglais (parties A et B au minimum).",
+   "seances": [
+    {
+     "id": "2026-12-29-exam-ue1",
+     "heure": "08:30-11:30",
+     "ue": "UE1",
+     "type": "Examen blanc",
+     "titre": "Examen blanc · UE 1 Fondamentaux du droit (3 h)",
+     "chapId": null,
+     "notion": "https://app.notion.com/p/3fc537c42d4b81cea9eaf384d12d9b51",
+     "video": null,
+     "manuel": "Pas de manuel pendant l'épreuve. Bonus après : Vuibert DCG 1 ch. 1, cas de synthèse « Cas Bernard » p. 20 (30 min)",
+     "resume": "## Examen blanc UE 1 (diagnostic)\n- **3 h**, sans document, note /100\n- Périmètre : **règle de droit et sources** (séances 1/4 et 2/4)\n- QCM (20) · questions de cours (20) · 3 cas pratiques (60)\n- Méthode du cas : **faits → problème → règle → application → conclusion**\n- À revoir avant : impératif / supplétif, art. 4 et 5 du Code civil, règlement / directive",
+     "flashcards": [],
+     "qcm": [
+      {
+       "question": "Le critère qui distingue le plus nettement la règle de droit de la règle morale est :",
+       "options": [
+        "son caractère général et abstrait",
+        "son caractère obligatoire pour la conscience",
+        "la sanction par l'autorité publique",
+        "son ancienneté dans la société"
+       ],
+       "correctIndex": 2,
+       "explication": "La coercition (sanction étatique) est le critère décisif."
+      },
+      {
+       "question": "« Rouler à droite » est un exemple de règle :",
+       "options": [
+        "morale, sans sanction de l'État",
+        "religieuse, d'origine coutumière",
+        "de politesse, sans caractère obligatoire",
+        "juridique et moralement neutre"
+       ],
+       "correctIndex": 3,
+       "explication": "Règle de droit sans contenu moral."
+      },
+      {
+       "question": "Le bloc de constitutionnalité ne comprend pas :",
+       "options": [
+        "la Déclaration des droits de l'homme de 1789",
+        "le Préambule de la Constitution de 1946",
+        "le Code civil de 1804",
+        "la Charte de l'environnement de 2004"
+       ],
+       "correctIndex": 2,
+       "explication": "Le Code civil est une loi ordinaire."
+      },
+      {
+       "question": "Un règlement européen :",
+       "options": [
+        "doit être transposé par une loi nationale",
+        "ne s'applique qu'aux États qui l'ont voté",
+        "n'a que la valeur d'une recommandation",
+        "s'applique directement dans tous les États membres"
+       ],
+       "correctIndex": 3,
+       "explication": "C'est la directive qui doit être transposée."
+      },
+      {
+       "question": "L'article 34 de la Constitution fixe :",
+       "options": [
+        "le domaine du règlement autonome",
+        "le domaine de la loi",
+        "la procédure des ordonnances",
+        "la supériorité des traités sur les lois"
+       ],
+       "correctIndex": 1,
+       "explication": "Art. 34 : domaine de la loi ; art. 37 : règlement ; art. 38 : ordonnances ; art. 55 : traités."
+      },
+      {
+       "question": "Un arrêté peut être pris par :",
+       "options": [
+        "un ministre, un préfet ou un maire",
+        "le Parlement, après un vote",
+        "le Conseil constitutionnel",
+        "la Cour de cassation"
+       ],
+       "correctIndex": 0,
+       "explication": "Le décret relève du Premier ministre ou du Président."
+      },
+      {
+       "question": "L'article 5 du Code civil interdit au juge :",
+       "options": [
+        "d'interpréter une loi obscure",
+        "de rendre des arrêts de règlement",
+        "de s'appuyer sur la doctrine",
+        "de suivre la jurisprudence"
+       ],
+       "correctIndex": 1,
+       "explication": "Une décision ne vaut que pour l'affaire jugée."
+      },
+      {
+       "question": "Pour qu'un usage soit une source du droit, il faut :",
+       "options": [
+        "un vote du Parlement qui le consacre",
+        "une publication au Journal officiel",
+        "une pratique répétée et le sentiment qu'elle est obligatoire",
+        "un arrêt de la Cour de cassation qui le crée"
+       ],
+       "correctIndex": 2,
+       "explication": "Élément matériel (répétition) + élément psychologique."
+      },
+      {
+       "question": "La doctrine :",
+       "options": [
+        "s'impose aux juges du fond",
+        "influence les juges sans avoir de force obligatoire",
+        "a la même valeur que la loi",
+        "est publiée au Journal officiel"
+       ],
+       "correctIndex": 1,
+       "explication": "Ce sont des opinions de juristes."
+      },
+      {
+       "question": "Une règle « supplétive » :",
+       "options": [
+        "s'applique à défaut d'accord contraire des parties",
+        "ne peut jamais être écartée par contrat",
+        "ne concerne que le droit public",
+        "ne s'applique qu'aux commerçants"
+       ],
+       "correctIndex": 0,
+       "explication": "Ex. : le lieu de paiement (domicile du débiteur, C. civ. art. 1342-6)."
+      }
+     ]
+    },
+    {
+     "id": "2026-12-29-ca",
+     "heure": "11:45-12:45",
+     "ue": "UE12",
+     "type": "Cours d'anglais",
+     "titre": "Cours d'anglais · Test de niveau (1/2) · rattrapage",
+     "chapId": "ue12-0",
+     "notion": "https://app.notion.com/p/3fc537c42d4b81c29ba6d037fb0d8380",
+     "video": null,
+     "manuel": "Pas de manuel : test rédigé par Claude dans la page Notion (sans dictionnaire ni traducteur)",
+     "resume": "## Test de niveau (1/2)\n- Partie A : grammaire et vocabulaire, 25 questions (20 min)\n- Partie B : compréhension écrite (15 min)\n- Partie C : e-mail professionnel de 100-130 mots (15 min)\n- Partie D : auto-évaluation CECRL\n- **Envoie à Claude** ton e-mail, tes scores A et B et tes coches avant le mardi 5 janv.",
+     "flashcards": [],
+     "qcm": [
+      {
+       "question": "She ___ in Montpellier since 2024.",
+       "options": [
+        "lives",
+        "has lived",
+        "is living",
+        "lived"
+       ],
+       "correctIndex": 1,
+       "explication": "Since 2024 → present perfect."
+      },
+      {
+       "question": "I ___ to the bank yesterday.",
+       "options": [
+        "go",
+        "have gone",
+        "went",
+        "was go"
+       ],
+       "correctIndex": 2,
+       "explication": "Yesterday = moment précis terminé → past simple."
+      },
+      {
+       "question": "There aren't ___ invoices left to check.",
+       "options": [
+        "some",
+        "no",
+        "much",
+        "any"
+       ],
+       "correctIndex": 3,
+       "explication": "Phrase négative → any."
+      },
+      {
+       "question": "If the client pays late, we ___ him a reminder.",
+       "options": [
+        "will send",
+        "would send",
+        "sent",
+        "sending"
+       ],
+       "correctIndex": 0,
+       "explication": "First conditional : if + présent, will + verbe."
+      },
+      {
+       "question": "The meeting was ___ than I expected.",
+       "options": [
+        "more long",
+        "longer",
+        "longest",
+        "as long"
+       ],
+       "correctIndex": 1,
+       "explication": "Comparatif d'un adjectif court : -er than."
+      },
+      {
+       "question": "Our accountant is used to ___ under pressure.",
+       "options": [
+        "work",
+        "working",
+        "worked",
+        "works"
+       ],
+       "correctIndex": 1,
+       "explication": "Be used to + -ing."
+      },
+      {
+       "question": "By the end of the year, the company ___ 50 new employees.",
+       "options": [
+        "will have hired",
+        "will hire",
+        "has hired",
+        "hires"
+       ],
+       "correctIndex": 0,
+       "explication": "By the end of… → future perfect."
+      },
+      {
+       "question": "The report ___ by the auditor last week.",
+       "options": [
+        "has checked",
+        "was checked",
+        "checked",
+        "is checked"
+       ],
+       "correctIndex": 1,
+       "explication": "Passif au passé : was + participe."
+      },
+      {
+       "question": "In British business English, a company's “turnover” usually means its:",
+       "options": [
+        "revenue (sales)",
+        "number of employees",
+        "profit",
+        "debt"
+       ],
+       "correctIndex": 0,
+       "explication": "Turnover = chiffre d'affaires."
+      },
+      {
+       "question": "A company's “liabilities” are:",
+       "options": [
+        "what it owns",
+        "its profits",
+        "its customers",
+        "what it owes"
+       ],
+       "correctIndex": 3,
+       "explication": "Liabilities = dettes (ce que l'entreprise doit)."
+      },
+      {
+       "question": "I wish I ___ more time to study.",
+       "options": [
+        "have",
+        "will have",
+        "am having",
+        "had"
+       ],
+       "correctIndex": 3,
+       "explication": "I wish + prétérit pour un regret présent."
+      },
+      {
+       "question": "He asked me where ___.",
+       "options": [
+        "did I work",
+        "do I work",
+        "I worked",
+        "I am work"
+       ],
+       "correctIndex": 2,
+       "explication": "Discours indirect : pas d'inversion sujet-verbe."
+      },
+      {
+       "question": "We need to ___ the deadline: the client wants the files on Friday.",
+       "options": [
+        "reach",
+        "meet",
+        "do",
+        "make"
+       ],
+       "correctIndex": 1,
+       "explication": "Meet a deadline = respecter un délai."
+      },
+      {
+       "question": "Despite ___ the risks, they invested.",
+       "options": [
+        "knowing",
+        "know",
+        "they knew",
+        "of knowing"
+       ],
+       "correctIndex": 0,
+       "explication": "Despite + -ing."
+      },
+      {
+       "question": "Hardly ___ the contract when the price went up.",
+       "options": [
+        "we had signed",
+        "we signed",
+        "did we signed",
+        "had we signed"
+       ],
+       "correctIndex": 3,
+       "explication": "Hardly… when : inversion (had we signed)."
+      },
+      {
+       "question": "Because of falling sales, the firm decided to ___ 20% of its staff.",
+       "options": [
+        "lay down",
+        "put off",
+        "lay off",
+        "take off"
+       ],
+       "correctIndex": 2,
+       "explication": "Lay off = licencier (économique)."
+      },
+      {
+       "question": "“Shareholders” are:",
+       "options": [
+        "people who lend money to a company",
+        "people who buy the company's products",
+        "people who manage the company daily",
+        "people who own shares in a company"
+       ],
+       "correctIndex": 3,
+       "explication": "Shareholders = actionnaires."
+      },
+      {
+       "question": "Unless the figures ___ correct, the auditor will not sign.",
+       "options": [
+        "aren't",
+        "will be",
+        "won't be",
+        "are"
+       ],
+       "correctIndex": 3,
+       "explication": "Unless = sauf si, + présent."
+      },
+      {
+       "question": "She ___ have left already: her coat is gone.",
+       "options": [
+        "must",
+        "can't",
+        "should",
+        "needs"
+       ],
+       "correctIndex": 0,
+       "explication": "Must have + participe = déduction quasi certaine."
+      },
+      {
+       "question": "It's high time we ___ a decision.",
+       "options": [
+        "make",
+        "will make",
+        "made",
+        "are making"
+       ],
+       "correctIndex": 2,
+       "explication": "It's high time + prétérit."
+      },
+      {
+       "question": "The CFO, ___ office is on the third floor, will join us.",
+       "options": [
+        "whose",
+        "who",
+        "which",
+        "that"
+       ],
+       "correctIndex": 0,
+       "explication": "Whose = dont (possession)."
+      },
+      {
+       "question": "“Cash flow” refers to:",
+       "options": [
+        "the profit shown at the end of the year",
+        "the total value of the company's assets",
+        "the money moving in and out of a business",
+        "the tax paid on the company's sales"
+       ],
+       "correctIndex": 2,
+       "explication": "Cash flow = flux de trésorerie."
+      },
+      {
+       "question": "Had the bank approved the loan, we ___ the new warehouse.",
+       "options": [
+        "would buy",
+        "will buy",
+        "would have bought",
+        "had bought"
+       ],
+       "correctIndex": 2,
+       "explication": "Conditionnel passé inversé : had + sujet…, would have + participe."
+      },
+      {
+       "question": "Which is the most appropriate opening for a formal email?",
+       "options": [
+        "Thank you for your email of 12 October",
+        "Thanks a lot for your mail",
+        "Cheers for the email",
+        "Thx for writing"
+       ],
+       "correctIndex": 0,
+       "explication": "Registre formel : Thank you for your email of…"
+      },
+      {
+       "question": "The new regulation is likely to ___ small businesses the most.",
+       "options": [
+        "effect",
+        "affect",
+        "afflict",
+        "infect"
+       ],
+       "correctIndex": 1,
+       "explication": "Affect = verbe (toucher) ; effect = nom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "jour": "Mercredi",
+   "message": "Correction des deux examens blancs avec les corrigés, carnet d'erreurs et tableau de bord. Réponds dans le chat aux 4 questions de la page.",
+   "seances": [
+    {
+     "id": "2026-12-30-bilan",
+     "heure": "08:30-11:00",
+     "ue": null,
+     "type": "Bilan",
+     "titre": "Correction des examens blancs + bilan de décembre et du trimestre",
+     "chapId": null,
+     "notion": "https://app.notion.com/p/3fc537c42d4b81978fa6fc0454b01f34",
+     "video": null,
+     "manuel": "Exercices ratés ou jamais faits : DCG 9 ch. 2 QCM 11-15 p. 44 (10 min) · DCG 9 ch. 1 ex. 2 « SARL STI » p. 26 (10 min) · DCG 9 ch. 4 ex. 1 « Jardiver » p. 99 (20 min) · DCG 1 ch. 2 « Cas Loroit » p. 40-41 (20 min)",
+     "resume": "## Correction + bilan du trimestre\n- Corrige les **deux examens blancs** avec les toggles des pages des 28 et 29 déc.\n- Remplis le **carnet d'erreurs** et classe chaque erreur en 3 piles\n- Tableau de bord : **Score**, **Fait**, **Indisponibilités** en Australie\n- Réponds dans le chat aux **4 questions** (manuels, fuseau, rythme, UE 5 / UE 8)\n- Vidéo d'un chapitre seulement si un dossier est **sous 65 %**",
+     "flashcards": [
+      {
+       "id": "fc-2026-12-30-bilan-01",
+       "q": "Apport en capital déposé en banque ?",
+       "a": "Débit 512 Banque / Crédit 101 Capital. 101 bouge seulement pour un apport : ce n'est jamais le compte qui paie."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-02",
+       "q": "401 ou 404 pour des kayaks de location achetés à crédit ?",
+       "a": "404 Fournisseurs d'immobilisations : les kayaks sont des immobilisations (2154), pas des achats courants."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-03",
+       "q": "Échéance d'emprunt : 500 € de capital + 40 € d'intérêts par virement ?",
+       "a": "Débit 164 Emprunts 500 + Débit 661 Charges d'intérêts 40 / Crédit 512 Banque 540. Seuls les intérêts sont une charge."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-04",
+       "q": "Qui établit les comptes ? Qui les certifie ?",
+       "a": "L'expert-comptable les établit ; le commissaire aux comptes les certifie. Jamais les deux pour la même société (indépendance)."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-05",
+       "q": "On présente au bilan une dette de 3 000 et une créance de 1 000 sur le même tiers : quelle règle ?",
+       "a": "Non-compensation : on montre les deux montants séparément, jamais la seule différence."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-06",
+       "q": "Article 4 du Code civil ?",
+       "a": "Le juge doit juger même si la loi est muette ou obscure ; sinon, il commet un déni de justice."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-07",
+       "q": "Lieu du paiement quand le contrat ne dit rien ?",
+       "a": "Au domicile du débiteur (C. civ. art. 1342-6) : règle supplétive, les parties peuvent prévoir autre chose."
+      },
+      {
+       "id": "fc-2026-12-30-bilan-08",
+       "q": "Règlement européen ou directive : lequel faut-il transposer ?",
+       "a": "La directive. Le règlement s'applique directement dans tous les États membres."
+      }
+     ],
+     "qcm": []
+    },
+    {
+     "id": "2026-12-30-aq",
+     "heure": "11:15-11:45",
+     "ue": "UE12",
+     "type": "Anglais quotidien",
+     "titre": "Anglais quotidien · Sole trader, partnership or limited company?",
+     "chapId": "ue12-1",
+     "notion": "https://app.notion.com/p/3fc537c42d4b81d28361c29610b2ea4d",
+     "video": null,
+     "manuel": "Pas de manuel : article rédigé par Claude dans la page Notion",
+     "resume": "## Legal structures\n- **Sole trader** : simple, mais **personally liable** pour les dettes\n- **Partnership** : plusieurs associés, en général eux aussi responsables\n- **Limited company** : **legal entity** séparée ; responsabilité limitée aux apports\n- UK : **Ltd** (privée) et **plc** (cotée) ; France : SARL, SAS, SA\n- Phrase à écrire avec **whereas**",
+     "flashcards": [
+      {
+       "id": "fc-2026-12-30-aq-01",
+       "q": "entrepreneur individuel",
+       "a": "sole trader"
+      },
+      {
+       "id": "fc-2026-12-30-aq-02",
+       "q": "société de personnes, association",
+       "a": "partnership"
+      },
+      {
+       "id": "fc-2026-12-30-aq-03",
+       "q": "société de capitaux (à responsabilité limitée)",
+       "a": "limited company"
+      },
+      {
+       "id": "fc-2026-12-30-aq-04",
+       "q": "responsable (de)",
+       "a": "liable (for)"
+      },
+      {
+       "id": "fc-2026-12-30-aq-05",
+       "q": "responsabilité (financière)",
+       "a": "liability"
+      },
+      {
+       "id": "fc-2026-12-30-aq-06",
+       "q": "personne morale",
+       "a": "legal entity"
+      },
+      {
+       "id": "fc-2026-12-30-aq-07",
+       "q": "créer, fonder",
+       "a": "to set up"
+      },
+      {
+       "id": "fc-2026-12-30-aq-08",
+       "q": "faire faillite",
+       "a": "to go bankrupt"
+      }
+     ],
+     "qcm": [
+      {
+       "question": "Why was being a sole trader risky for Brightwell's founder?",
+       "options": [
+        "She had to share the profits with a partner",
+        "She was not allowed to sell bikes at markets",
+        "She had to fill in a lot of complicated forms",
+        "She was personally liable for the business's debts"
+       ],
+       "correctIndex": 3,
+       "explication": "« A sole trader is personally liable for the debts of the business »."
+      },
+      {
+       "question": "What is true about a limited company?",
+       "options": [
+        "Its owners must repay all its debts personally",
+        "It can only have one owner at a time",
+        "It cannot borrow money from a bank",
+        "It is a separate legal entity with its own rights"
+       ],
+       "correctIndex": 3,
+       "explication": "It can sign contracts and borrow money in its own name."
+      },
+      {
+       "question": "In the UK, a large company listed on the stock exchange is usually:",
+       "options": [
+        "a private limited company (Ltd)",
+        "a sole trader with employees",
+        "a public limited company (plc)",
+        "a traditional partnership"
+       ],
+       "correctIndex": 2,
+       "explication": "Ltd = private ; plc = public, listed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "jour": "Jeudi",
+   "message": "Pause du 31 décembre : pas de séance. Bonne fin d'année !",
+   "seances": []
+  },
+  {
+   "date": "2027-01-01",
+   "jour": "Vendredi",
+   "message": "Bonne année ! Jour férié : pas de séance. Si tu veux, 10 minutes de flashcards suffisent.",
+   "seances": []
+  },
+  {
+   "date": "2027-01-02",
+   "jour": "Samedi",
+   "message": "Révision de rentrée : pile 3 (erreurs des examens blancs), puis examen court ou questions ratées. Lundi, reprise avec Partie double 3/3.",
+   "seances": [
+    {
+     "id": "2027-01-02-bilan",
+     "heure": "09:00-11:00",
+     "ue": null,
+     "type": "Bilan",
+     "titre": "Révision de rentrée · bilan d'octobre-novembre (3 piles + examen court)",
+     "chapId": null,
+     "notion": "https://app.notion.com/p/3fc537c42d4b81a4b111ca6c7ec6b192",
+     "video": null,
+     "manuel": "Du plus court au plus long : DCG 9 ch. 1 ex. 2 « SARL STI » p. 26 (10 min) · DCG 9 ch. 2 QCM 11-15 p. 44 (10 min) ; bonus : DCG 9 ch. 1 ex. 5 « Meriem » p. 27 (30 min), DCG 1 ch. 2 « Cas Loroit » p. 40-41 (20 min)",
+     "resume": "## Révision de rentrée (sam. 2 janv.)\n- Commence par ta **pile 3** : les erreurs des examens blancs\n- **Examen court** /100 seulement si tu n'as pas fait les examens blancs ; sinon refais les questions ratées\n- Réinjection 🔴 : Définir la compta, Profession, Normalisation, Partie double (**401 / 404**), Règle de droit\n- Q4, Q5 et le cas A préparent **Partie double 3/3** (lun. 4 janv.)\n- **Vidéos de première révision** seulement sur tes hésitations",
+     "flashcards": [
+      {
+       "id": "fc-2027-01-02-bilan-01",
+       "q": "Principe d'image fidèle ?",
+       "a": "Les comptes annuels doivent donner une représentation honnête du patrimoine, de la situation financière et du résultat (C. com. art. L123-14)."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-02",
+       "q": "Principe du coût historique ?",
+       "a": "Un bien reste inscrit à sa valeur d'entrée (prix d'achat), même s'il prend de la valeur ensuite."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-03",
+       "q": "Encaissement en espèces d'une facture client déjà enregistrée ?",
+       "a": "Débit 53 Caisse / Crédit 411 Clients."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-04",
+       "q": "Sens du solde normal de 164 Emprunts ? De 512 Banque (trésorerie positive) ?",
+       "a": "164 : créditeur (dette). 512 : débiteur (l'argent disponible est un actif)."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-05",
+       "q": "Journal, grand livre, balance : qui contient quoi ?",
+       "a": "Journal : les écritures par date. Grand livre : tous les comptes avec leurs mouvements. Balance : la liste des soldes de tous les comptes."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-06",
+       "q": "Achat d'un four professionnel à crédit par une boulangerie ?",
+       "a": "Débit 2154 Matériel industriel / Crédit 404 Fournisseurs d'immobilisations."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-07",
+       "q": "Caractère général et impersonnel de la règle de droit ?",
+       "a": "Elle s'applique à toutes les personnes placées dans la même situation, sans viser quelqu'un en particulier."
+      },
+      {
+       "id": "fc-2027-01-02-bilan-08",
+       "q": "Clause d'un contrat contraire à une règle d'ordre public : que se passe-t-il ?",
+       "a": "La clause est écartée (réputée non écrite) et la règle légale s'applique ; le reste du contrat reste valable."
+      }
+     ],
+     "qcm": [
+      {
+       "question": "Le principe d'image fidèle signifie que les comptes annuels doivent :",
+       "options": [
+        "donner une représentation honnête du patrimoine, de la situation financière et du résultat",
+        "reproduire exactement les relevés bancaires de l'exercice, ligne par ligne",
+        "présenter tous les biens de l'entreprise à leur valeur de marché du jour",
+        "rester identiques d'une année sur l'autre, sans aucun changement de présentation"
+       ],
+       "correctIndex": 0,
+       "explication": "C. com. art. L123-14."
+      },
+      {
+       "question": "Un commissaire aux comptes certifie les comptes d'une SAS. Il ne peut pas, en même temps :",
+       "options": [
+        "rédiger un rapport sur les comptes annuels de cette SAS",
+        "signaler au procureur certains faits délictueux découverts",
+        "vérifier la sincérité des informations données aux associés",
+        "tenir la comptabilité de cette même SAS"
+       ],
+       "correctIndex": 3,
+       "explication": "Le CAC ne certifie pas des comptes qu'il a établis (indépendance)."
+      },
+      {
+       "question": "Sam & Co a acheté un terrain 80 000 € il y a dix ans ; il en vaut 150 000 € aujourd'hui. Il reste au bilan pour 80 000 €. C'est le principe :",
+       "options": [
+        "d'importance relative",
+        "du coût historique",
+        "de non-compensation",
+        "de permanence des méthodes"
+       ],
+       "correctIndex": 1,
+       "explication": "Un bien reste à sa valeur d'entrée."
+      },
+      {
+       "question": "Un client règle en espèces une facture de 300 € déjà enregistrée :",
+       "options": [
+        "débit 411, crédit 53",
+        "débit 53, crédit 707",
+        "débit 707, crédit 411",
+        "débit 53, crédit 411"
+       ],
+       "correctIndex": 3,
+       "explication": "L'argent entre en caisse, la créance disparaît."
+      },
+      {
+       "question": "Lequel de ces comptes a normalement un solde créditeur ?",
+       "options": [
+        "512 Banque (trésorerie positive)",
+        "607 Achats de marchandises",
+        "164 Emprunts auprès des établissements de crédit",
+        "2183 Matériel de bureau et informatique"
+       ],
+       "correctIndex": 2,
+       "explication": "Une dette (passif) a un solde créditeur."
+      },
+      {
+       "question": "Le grand livre regroupe :",
+       "options": [
+        "toutes les opérations, classées par date d'enregistrement",
+        "la liste des soldes de tous les comptes à une date donnée",
+        "l'ensemble des comptes de l'entreprise, avec tous leurs mouvements",
+        "les factures reçues et émises, classées par client et par fournisseur"
+       ],
+       "correctIndex": 2,
+       "explication": "Le journal classe par date ; la balance liste les soldes."
+      },
+      {
+       "question": "La balance de Sam & Co est équilibrée. On peut seulement en conclure que :",
+       "options": [
+        "les totaux des débits et des crédits sont égaux, sans garantir l'absence d'erreur",
+        "aucune écriture n'a été oubliée pendant l'exercice",
+        "tous les montants ont été passés dans les bons comptes",
+        "le résultat de l'exercice est forcément un bénéfice"
+       ],
+       "correctIndex": 0,
+       "explication": "La balance ne voit ni oubli, ni doublon, ni mauvais compte du bon côté."
+      },
+      {
+       "question": "Le caractère « général et impersonnel » de la règle de droit signifie qu'elle :",
+       "options": [
+        "s'applique à toutes les personnes placées dans la même situation",
+        "est toujours écrite dans un texte publié au Journal officiel",
+        "est assortie d'une sanction prononcée par l'autorité publique",
+        "a forcément été votée par le Parlement après un débat"
+       ],
+       "correctIndex": 0,
+       "explication": "Elle vise des situations, pas des personnes nommées."
+      },
+      {
+       "question": "Pendant un procès, l'avocat de Sam soutient qu'une loi en vigueur porte atteinte à la liberté d'entreprendre garantie par la Constitution. Il soulève :",
+       "options": [
+        "un recours pour excès de pouvoir devant le juge administratif",
+        "une question prioritaire de constitutionnalité (QPC)",
+        "une exception de conventionnalité devant la Cour de justice de l'UE",
+        "une saisine du Conseil constitutionnel par soixante députés"
+       ],
+       "correctIndex": 1,
+       "explication": "Art. 61-1 : contrôle a posteriori d'une loi en vigueur."
+      },
+      {
+       "question": "Le contrat de travail de Lina prévoit 3 jours de congé pour son mariage ; la convention collective en prévoit 5. Lina a droit à :",
+       "options": [
+        "3 jours, car le contrat signé par Lina s'impose",
+        "8 jours, en additionnant les deux textes",
+        "4 jours, le minimum fixé par le Code du travail",
+        "5 jours, grâce au principe de faveur"
+       ],
+       "correctIndex": 3,
+       "explication": "On applique la clause la plus favorable au salarié."
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-aq",
+     "heure": "11:15-11:45",
+     "ue": "UE12",
+     "type": "Anglais quotidien",
+     "titre": "Anglais quotidien · Who does what at Brightwell?",
+     "chapId": "ue12-1",
+     "notion": "https://app.notion.com/p/3fc537c42d4b810da11df4fe2f9177ab",
+     "video": null,
+     "manuel": "Pas de manuel : article rédigé par Claude dans la page Notion",
+     "resume": "## Departments and the org chart\n- **Org chart** = organigramme : qui fait quoi, qui **reports to** qui\n- **Managing director** → **board of directors** ; chaque service a un **head of department**\n- Services : production, R&D, sales and marketing, **HR**, finance\n- **Line manager** = supérieur direct\n- Une bonne entreprise communique aussi **across departments**",
+     "flashcards": [
+      {
+       "id": "fc-2027-01-02-aq-01",
+       "q": "organigramme",
+       "a": "organisation chart (org chart)"
+      },
+      {
+       "id": "fc-2027-01-02-aq-02",
+       "q": "dépendre de, rendre compte à",
+       "a": "to report to"
+      },
+      {
+       "id": "fc-2027-01-02-aq-03",
+       "q": "directeur général",
+       "a": "managing director"
+      },
+      {
+       "id": "fc-2027-01-02-aq-04",
+       "q": "conseil d'administration",
+       "a": "board of directors"
+      },
+      {
+       "id": "fc-2027-01-02-aq-05",
+       "q": "chef de service",
+       "a": "head of department"
+      },
+      {
+       "id": "fc-2027-01-02-aq-06",
+       "q": "ressources humaines",
+       "a": "human resources (HR)"
+      },
+      {
+       "id": "fc-2027-01-02-aq-07",
+       "q": "supérieur hiérarchique direct",
+       "a": "line manager"
+      },
+      {
+       "id": "fc-2027-01-02-aq-08",
+       "q": "recruter",
+       "a": "to recruit"
+      }
+     ],
+     "qcm": [
+      {
+       "question": "What does the finance department do at Brightwell?",
+       "options": [
+        "It designs new models and batteries",
+        "It keeps the accounts and prepares the budget",
+        "It recruits and trains new staff",
+        "It finds new customers for the bikes"
+       ],
+       "correctIndex": 1,
+       "explication": "« Keeps the accounts, prepares the budget »."
+      },
+      {
+       "question": "“To report to someone” means:",
+       "options": [
+        "to work under someone's authority and inform them",
+        "to write a newspaper article about someone",
+        "to complain about someone to the police",
+        "to send someone a financial report every year"
+       ],
+       "correctIndex": 0,
+       "explication": "Report to = dépendre de, rendre compte à."
+      },
+      {
+       "question": "How did the R&D engineers get feedback on the battery?",
+       "options": [
+        "They waited for an official report",
+        "They talked directly to the factory workers",
+        "They asked the board of directors",
+        "They sent a survey to their customers"
+       ],
+       "correctIndex": 1,
+       "explication": "They went to the factory floor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "jour": "Dimanche",
+   "message": "Repos. Demain : reprise avec Partie double 3/3 (UE 9). Pense à saisir tes indisponibilités de janvier.",
+   "seances": []
+  }
+ ]
+}
